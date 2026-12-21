@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "webdroid",
+  "version": "${version}",
+  "name": "Web Droid HUD",
+  "description": "Окно с браузером поверх HUD для Яндекс Музыки.",
+  "authors": ["Niko"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.niko.webdroid.WebBridgeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
