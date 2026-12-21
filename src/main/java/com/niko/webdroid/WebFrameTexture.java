@@ -47,7 +47,8 @@ final class WebFrameTexture {
                 int g = rgba[i + 1] & 0xFF;
                 int b = rgba[i + 2] & 0xFF;
                 int a = rgba[i + 3] & 0xFF;
-                image.setColorArgb(x, y, (a << 24) | (r << 16) | (g << 8) | b);
+                // NativeImage (Yarn 1.21.1) хранит пиксель как ABGR, поэтому порядок другой
+                image.setColor(x, y, (a << 24) | (b << 16) | (g << 8) | r);
                 i += 4;
             }
         }
