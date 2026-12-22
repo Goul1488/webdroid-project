@@ -18,7 +18,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 public final class WebBridgeClient implements ClientModInitializer {
     private static final Logger LOGGER = LoggerFactory.getLogger("webdroid");
-    static final String START_URL = "https://music.yandex.ru/";
+    static final String START_URL = "https://www.google.com/";
     private static final int WIDTH = 640;
     private static final int HEIGHT = 360;
     private static final int HUD_X = 10;

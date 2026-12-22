@@ -5,7 +5,13 @@
   "name": "Web Droid HUD",
   "description": "Окно с браузером поверх HUD для Яндекс Музыки.",
   "authors": ["Niko"],
+  "contact": {
+    "homepage": "https://github.com/Goul1488/webdroid-project",
+    "sources": "https://github.com/Goul1488/webdroid-project",
+    "issues": "https://github.com/Goul1488/webdroid-project/issues"
+  },
   "license": "MIT",
+  "icon": "assets/webdroid/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": ["com.niko.webdroid.WebBridgeClient"]
